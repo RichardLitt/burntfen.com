@@ -4,16 +4,18 @@ title: "The User Is Drunk"
 ranking: 5
 picture: the-user-is-drunk.png
 picture-small: the-user-is-drunk-200.png
-status: Ongoing
+status: 2015-2025
 stub: "UX Consultancy"
 role: Founder
 outbound: http://theuserisdrunk.com
 ---
 {% include JB/setup %}
 
-The User Is Drunk is a UX/UI consultancy website, with a twist: I review sites while under the influence of alcohol. The site went viral: it hit the top of Hacker News, gathered 100k hits in the first week, and generated over 50+ clients, including some major companies like Hubspot, Gizmodo, and VWO.
+The User Is Drunk was a UX/UI consultancy website, with a twist: I reviewed sites while under the influence of alcohol. The site went viral. It hit the top of Hacker News, gathered 100k hits in the first week, and generated over 100 clients, including some major companies like Hubspot, Gizmodo, and VWO.
 
 I wrote a retrospective on Medium that got over 100 recommends: [The User Has Sobered Up](https://medium.com/@richlitt/the-user-has-sobered-up-df0b411997ea#.zbdpg4f1t), and [this post](https://www.shopify.com/partners/blog/78184134-10-things-i-learned-about-ux-by-being-drunk) on Shopify's blog about some tips concerning UX.
+
+I stopped doing this regularly at some point in the early 2020s, and had my last session in 2025. I no longer enjoy drinking now that I am in my 30s, but it was a fun project while it lasted.
 
 #### Press
 
