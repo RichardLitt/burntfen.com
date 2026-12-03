@@ -224,28 +224,30 @@
   bib: /publications/bib/LittauerInReviewNumeniusArquatus.bib
 
 - year: 2026
-  type: [Journal Article, Short Note]
+  date: "2026-12-01"
+  type: [Journal Article, Full Paper]
   topics: [Ornithology, Taxonomic Nomenclature]
   peer_reviewed: true
-  status: In Press
   title: "Amendments to the 6th edition (2024) of the Checklist of the Birds of New Zealand"
   citation: |-
-    Colin M. Miskelly, Richard Littauer, Pascale Lubbe, Nicolas J. Rawlence, Alan J.D. Tennyson (2026). Amendments to the 6th edition (2024) of the Checklist of the Birds of New Zealand. *Notornis*. In press.
-  doi:
-  pdf:
-  bib: /publications/bib/MiskellyInPressAmendments.bib
+    Colin M. Miskelly, Richard Littauer, Pascale Lubbe, Nicolas J. Rawlence, Alan J.D. Tennyson (2026). Amendments to the 6th edition (2024) of the Checklist of the Birds of New Zealand. *Notornis* 73(4): 333–346.
+  doi: 10.63172/311967ducubq
+  url: https://www.birdsnz.org.nz/publications/amendments-to-the-6th-edition-2024-of-the-checklist-of-the-birds-of-new-zealand/
+  pdf: https://www.birdsnz.org.nz/wp-content/uploads/2026/12/Miskelly_etal_Checklist_734_333-346.pdf
+  bib: /publications/bib/Miskelly2026Amendments.bib
 
 - year: 2026
+  date: "2026-12-01"
   type: [Journal Article, Short Note]
   topics: [Ornithology]
   peer_reviewed: true
-  status: In Press
   title: "When should newly-breeding bird species be considered resident in Aotearoa/New Zealand?"
   citation: |-
-    Colin M. Miskelly, Peter J. de Lange, Richard Littauer, Troy D. Makan, Nicolas J. Rawlence, Hugh A. Robertson, Alan J.D. Tennyson (2026). When should newly-breeding bird species be considered resident in Aotearoa/New Zealand? *Notornis*. In press.
-  doi:
-  pdf:
-  bib: /publications/bib/MiskellyInPressNewlyBreeding.bib
+    Colin M. Miskelly, Peter J. de Lange, Richard Littauer, Troy D. Makan, Nicolas J. Rawlence, Hugh A. Robertson, Alan J.D. Tennyson (2026). When should newly-breeding bird species be considered resident in Aotearoa/New Zealand? *Notornis* 73(4): 352–354.
+  doi: 10.63172/339654scejsp
+  url: https://www.birdsnz.org.nz/publications/when-should-newly-breeding-bird-species-be-considered-resident-in-aotearoa-new-zealand/
+  pdf: https://www.birdsnz.org.nz/wp-content/uploads/2026/12/Shortnote_Miskelly_etal_734_352-354.pdf
+  bib: /publications/bib/Miskelly2026NewlyBreeding.bib
 
 - year: 2026
   date: "2026-11-04"
