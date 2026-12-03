@@ -4,7 +4,7 @@ title: "The User Is My Mom"
 ranking: 9
 picture: the-user-is-my-mom.png
 picture-small: the-user-is-my-mom-200.png
-status: Ongoing
+status: 2015-2025
 stub: "UX Consultancy"
 role: Cofounder
 outbound: http://theuserismymom.com
@@ -13,7 +13,7 @@ outbound: http://theuserismymom.com
 
 Collaborators: _Scotty Allen, Pam Allen_
 
-The User Is My Mom is a follow-up product to [The User is Drunk](../the-user-is-drunk), where my friend _Scotty Allen_'s mom, _Pam Allen_, reviewed sites while we guided her through them. The idea was that an older person, who hadn't grown up with the internet, would have different opinions about good UX than most current designers or focus groups.
+The User Is My Mom was a follow-up product to [The User is Drunk](../the-user-is-drunk), where my friend _Scotty Allen_'s mom, _Pam Allen_, reviewed sites while we guided her through them. The idea was that an older person, who hadn't grown up with the internet, would have different opinions about good UX than most current designers or focus groups.
 
 While not as successful as The User Is Drunk, it did fairly well, and got a good deal of press and some dozen or so clients, before we closed off the pay-whenever-you-want service and moved it to a contract consultancy service. It has 50k~ page views, and also hit the top of Hacker News.
 
