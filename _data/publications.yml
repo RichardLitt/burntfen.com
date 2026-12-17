@@ -56,13 +56,13 @@
   bib: /publications/bib/LittauerInReviewHodgenorum.bib
 
 - year: In Review
-  type: [Journal Article, Full Paper]
+  type: [Journal Article, Short Paper]
   topics: [Ornithology, Literary Studies]
   peer_reviewed: false
   status: In Review
-  title: "Katherine Mansfield’s Prelude may reference a Laughing Owl Ninox albifacies"
+  title: "Katherine Mansfield’s *Prelude* may reference a whēkau (laughing owl, *Ninox albifacies*)"
   citation: |-
-    Richard Littauer. Katherine Mansfield’s *Prelude* may reference a Laughing Owl *Ninox albifacies*. In review.
+    Richard Littauer. Katherine Mansfield’s *Prelude* may reference a whēkau (laughing owl, *Ninox albifacies*). In review.
   doi:
   pdf:
   bib: /publications/bib/LittauerInReviewKatherineMansfields.bib
