@@ -8,6 +8,11 @@
   font-size: 20px;
 }
 
+.daily-note img {
+  max-width: min(100%, 600px);
+  height: auto;
+}
+
 #subscribe button {
   background: none;
   border: 0;
