@@ -9,7 +9,7 @@ I collected parcels. Yesterday, I spent an hour (an hour!) trying to exchange tr
 
 Mostly, today I worked on a presentation I am giving on Saturday. You're invited. It's about the birds of Amoy, the old name for Xiamen, used back when Amoy Hokkien was the main language here. I was invited to give a talk by the owner of the zine shop I wandered into a few weeks ago – the topic she asked for was, widely, "birds". I decided that this would be a good time to make a presentation about type localities to a general audience. 
 
-![A poster talking about my talk](img/posts/birds_of_amoy.png)
+![A poster talking about my talk](assets/img/posts/birds_of_amoy.png)
 
 In short, every scientific name for every species is based on a type specimen, one or a few individuals that were pointed to as the archetypes for that species. Wherever those specimens were gathered is the "type locality". Out of the 10,000 bird species, 23 are described based only on specimens from Xiamen (more or less: 28 species-group names out of 33684 names in [AviList](https://www.avilist.org/)). These birds are special to this area and this area alone, because anyone who sees these birds here can say, "I saw them where they were first described."
 
